@@ -1,0 +1,39 @@
+
+{
+  "schema_version": "1.0",
+  "cards": [
+    {
+      "id": "PN-20261127-001",
+      "title": "Portalfunktionen NAVI / CARE bewerten",
+      "description": "Produktzuordnung und Mehrwert der vorgeschlagenen Funktionen prüfen.",
+      "priority": "mittel",
+      "list": "Offen",
+      "labels": [
+        "🔎 Prüfung erforderlich",
+        "💡 Ideen & Strategie",
+        "💻 Entwicklung & Technik"
+      ],
+      "checkpoints": [
+        {
+          "name": "Checkpoint 1 – Produktzuordnung",
+          "items": [
+            "Funktionen NAVI oder CARE zuordnen",
+            "Mögliche Schnittstellen identifizieren"
+          ]
+        },
+        {
+          "name": "Checkpoint 2 – Nutzen bewerten",
+          "items": [
+            "Mehrwert für Nutzer prüfen",
+            "Entwicklungsaufwand einschätzen"
+          ]
+        }
+      ],
+      "definition_of_done": [
+        "Produktzuordnung abgeschlossen",
+        "Nutzen bewertet",
+        "Nächste Schritte dokumentiert"
+      ]
+    }
+  ]
+}

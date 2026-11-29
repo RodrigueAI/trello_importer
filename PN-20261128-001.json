@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "cards": [
+    {
+      "id": "PN-20261128-001",
+      "title": "Gründermeeting – Bertelsmann Stiftung, InfoCure, Pressearbeit und nächste Schritte abstimmen",
+      "description": "Ziel: Beim Gründermeeting am Montag, 30.11.2026, die offenen Themen gemeinsam priorisieren, Entscheidungen treffen und Verantwortlichkeiten sowie Termine festlegen.\n\nAusgangslage: André hat zwei E-Mail-Entwürfe an die Bertelsmann Stiftung vorbereitet (Pflegestudie und InfoCure-Pilot 2027). Als Anlagen sind Kurzexposé und Westfalen-Blatt-Artikel vom 25.11.2026 vorgesehen. Weitere Medienkontakte sollen zeitnah geprüft werden.\n\nDie Aussagen zum Produktstand müssen mit dem aktuellen technischen Stand und den aktuellen Investorenunterlagen abgeglichen werden. NAVI und CARE getrennt betrachten. Keine ungeprüften Aussagen zu Barrierefreiheit, Sprachfunktionen, DiPA-Erstattung oder KI-Freigabe.",
+      "priority": "hoch",
+      "list": "Offen",
+      "labels": [
+        "🔎 Prüfung erforderlich",
+        "🤝 Kooperationen & Förderung",
+        "🏢 Organisation",
+        "💡 Ideen & Strategie"
+      ],
+      "checkpoints": [
+        {
+          "name": "Checkpoint 1 – Gründermeeting vorbereiten",
+          "items": [
+            "Termin für Montag, 30.11.2026, abstimmen",
+            "Offene Trello- und GitHub-Aufgaben sichten",
+            "Kurzfristig umsetzbare Maßnahmen, Blocker und Abhängigkeiten sammeln",
+            "Agenda und notwendige Entscheidungen vorbereiten"
+          ]
+        },
+        {
+          "name": "Checkpoint 2 – Bertelsmann Stiftung: Pflegestudie",
+          "items": [
+            "E-Mail an Michaela Hermann und Eric Thode fachlich prüfen",
+            "Studienzahlen und Bezug zur Empfehlung anhand der Originalquelle prüfen",
+            "Nutzenversprechen und tatsächlichen NAVI-Funktionsstand abgleichen",
+            "CARE-Tagebuch und mögliche DiPA-Erstattung als geplante, gesondert zu prüfende Perspektive kennzeichnen",
+            "Kurzexposé und Westfalen-Blatt-Artikel auf Aktualität und Weitergaberechte prüfen",
+            "Korrekturen abstimmen und Versandentscheidung treffen"
+          ]
+        },
+        {
+          "name": "Checkpoint 3 – InfoCure: Pilot 2027",
+          "items": [
+            "E-Mail an Dr. Schmidt-Kaehler und Dr. Münch prüfen",
+            "Strategisches Dossier und Voraussetzungen für die Pilot-Erweiterung prüfen",
+            "Mehrsprachigkeit, WCAG 2.1 AA, Spracheingabe, MD-Übung, Tagebuch und B2B-Bereich mit aktuellem Freigabestand abgleichen",
+            "Regelbasierte Navigation und geplante KI-Funktionen einschließlich Vialo klar abgrenzen",
+            "Mindestanforderungen, Nachweise, Gebührenmodell und Teilnahme in der Gründungsphase als Gesprächspunkte festhalten",
+            "Zahlen, Quellen und Aussagen zur Weiterleitung an das BMG prüfen",
+            "Interessenbekundung und Gesprächsanfrage abstimmen"
+          ]
+        },
+        {
+          "name": "Checkpoint 4 – Pressearbeit",
+          "items": [
+            "Relevanz und Ansprechpartner bei Sat.1, WDR Lokalzeit OWL und Radio Bielefeld prüfen",
+            "Aktualität des Westfalen-Blatt-Artikels für die Ansprache nutzen",
+            "Kernbotschaft und freigegebene Produktinformationen abstimmen",
+            "Weitergaberechte für Artikel und Anlagen prüfen",
+            "Entscheiden, welche Medien wann und durch wen angesprochen werden"
+          ]
+        },
+        {
+          "name": "Checkpoint 5 – Entscheidungen und nächste Schritte",
+          "items": [
+            "Kurzfristige Maßnahmen von späteren Produktideen trennen",
+            "NAVI- und CARE-Aufgaben getrennt priorisieren",
+            "Rechtliche und technische Freigaben sowie offene Abhängigkeiten dokumentieren",
+            "Verantwortliche und Zieltermine festlegen",
+            "Bei Bedarf separate Folgeaufgaben in Trello oder GitHub erstellen"
+          ]
+        }
+      ],
+      "definition_of_done": [
+        "Gründermeeting durchgeführt und Entscheidungen dokumentiert",
+        "Beide E-Mail-Entwürfe und Anlagen geprüft; Versandfreigabe oder notwendige Korrekturen festgehalten",
+        "Entscheidung zur InfoCure-Interessenbekundung und Presseansprache getroffen",
+        "Nächste Aufgaben mit Verantwortlichen, Prioritäten und Terminen dokumentiert"
+      ]
+    }
+  ]
+}
