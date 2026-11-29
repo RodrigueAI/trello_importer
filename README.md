@@ -54,13 +54,13 @@ pip install -r requirements.txt
 ### Standard-Import
 
 ```bash
-python3 trello_import.py example.json
+python3 trello_import.py json/example.json
 ```
 
 ### Dry-Run (Testlauf ohne Änderungen in Trello)
 
 ```bash
-python3 trello_import.py example.json --dry-run
+python3 trello_import.py json/example.json --dry-run
 ```
 
 ### Weitere CLI-Optionen
@@ -96,40 +96,43 @@ Die Eingabedatei muss `schema_version: "1.0"` und ein nicht-leeres Array `cards`
 | `checkpoints` | `object[]` | Nein | Liste von Checklisten mit je `name` (`string`) und `items` (`string[]`) |
 | `definition_of_done` | `string[]` | Nein | Einträge für die „Definition of Done"-Checkliste |
 
-### Beispiel (`example.json`)
+### Beispiel (`json/example.json`)
 
 ```json
 {
   "schema_version": "1.0",
   "cards": [
     {
-      "id": "PN-001",
-      "title": "Portalfunktionen bewerten - NAVI / CARE",
-      "description": "Funktionen auf Nutzen, Machbarkeit und Produktzuordnung pruefen.",
+      "id": "PN-20261127-001",
+      "title": "Portalfunktionen NAVI / CARE bewerten",
+      "description": "Produktzuordnung und Mehrwert der vorgeschlagenen Funktionen prüfen.",
       "priority": "mittel",
-      "labels": ["Produktstrategie", "Analyse"],
-      "list": "To Do",
+      "list": "Offen",
+      "labels": [
+        "🔎 Prüfung erforderlich",
+        "💡 Ideen & Strategie",
+        "💻 Entwicklung & Technik"
+      ],
       "checkpoints": [
         {
-          "name": "Checkpoint 1 - Funktionen pruefen",
+          "name": "Checkpoint 1 – Produktzuordnung",
           "items": [
-            "Verfahrensuebergreifende Fallfuehrung pruefen",
-            "MD-Uebung bewerten",
-            "Pflegetagebuch mit Spracheingabe pruefen"
+            "Funktionen NAVI oder CARE zuordnen",
+            "Mögliche Schnittstellen identifizieren"
           ]
         },
         {
-          "name": "Checkpoint 2 - Produktzuordnung",
+          "name": "Checkpoint 2 – Nutzen bewerten",
           "items": [
-            "Funktionen NAVI oder CARE zuordnen",
-            "Technische Abhaengigkeiten dokumentieren"
+            "Mehrwert für Nutzer prüfen",
+            "Entwicklungsaufwand einschätzen"
           ]
         }
       ],
       "definition_of_done": [
-        "Alle Funktionen bewertet",
-        "Produktzuordnung dokumentiert",
-        "Naechste Schritte festgelegt"
+        "Produktzuordnung abgeschlossen",
+        "Nutzen bewertet",
+        "Nächste Schritte dokumentiert"
       ]
     }
   ]
